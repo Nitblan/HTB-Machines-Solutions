@@ -1,0 +1,16 @@
+# Nmap 7.993 scan initiated Mon Dec  7 15:38:39 2026 as: nmap -sCV -Pn -p22,80 -oN Targeted 10.129.229.141
+Nmap scan report for 10.129.229.141
+Host is up (0.11s latency).
+
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 7.5 (protocol 2.0)
+| ssh-hostkey: 
+|   2048 c4:ff:81:aa:ac:df:66:9e:da:e1:c8:78:00:ab:32:9e (RSA)
+|   256 b3:e7:54:6a:16:bd:c9:29:1f:4a:8c:cd:4c:01:24:27 (ECDSA)
+|_  256 38:64:ac:57:56:44:d5:69:de:74:a8:88:dc:a0:b4:fd (ED25519)
+80/tcp open  http    nginx 1.12.2
+|_http-server-header: nginx/1.12.2
+|_http-title: Did not follow redirect to /list.html
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec  7 15:38:51 2026 -- 1 IP address (1 host up) scanned in 11.61 seconds
