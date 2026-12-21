@@ -1,0 +1,5 @@
+# Nmap 7.991 scan initiated Thu Sep 24 19:31:21 2026 as: nmap -p- --open -sS --min-rate 5000 -vvv -n -Pn -sV -oG Allports 10.129.239.191
+# Ports scanned: TCP(65535;1-65535) UDP(0;) SCTP(0;) PROTOCOLS(0;)
+Host: 10.129.239.191 ()	Status: Up
+Host: 10.129.239.191 ()	Ports: 22/open/tcp//ssh//OpenSSH 9.6p1 Ubuntu 3ubuntu13.16 (Ubuntu Linux; protocol 2.0)/, 80/open/tcp//http//nginx 1.24.0 (Ubuntu)/, 110/open/tcp//pop3//Dovecot pop3d/, 111/open/tcp//rpcbind//2-4 (RPC #100000)/, 143/open/tcp//imap//Dovecot imapd (Ubuntu)/, 993/open/tcp//imaps?///, 995/open/tcp//pop3s?///, 2049/open/tcp//nfs_acl//3 (RPC #100227)/, 33581/open/tcp//mountd//1-3 (RPC #100005)/, 34595/open/tcp//nlockmgr//1-4 (RPC #100021)/, 42229/open/tcp//mountd//1-3 (RPC #100005)/, 57265/open/tcp//mountd//1-3 (RPC #100005)/, 59901/open/tcp//status//1 (RPC #100024)/
+# Nmap done at Thu Sep 24 19:31:46 2026 -- 1 IP address (1 host up) scanned in 24.72 seconds
