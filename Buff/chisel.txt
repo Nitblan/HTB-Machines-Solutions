@@ -1,0 +1,2 @@
+chisel server -p 9999 --reverse 
+chisel.exe client 10.10.15.194:9999 R:8888:127.0.0.1:8888
