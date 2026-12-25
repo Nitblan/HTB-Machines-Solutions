@@ -1,0 +1,16 @@
+# Nmap 7.993 scan initiated Fri Dec 25 12:05:48 2026 as: nmap -sCV -p2222,42135,59777 -oN Targeted 10.129.238.59
+Nmap scan report for 10.129.238.59
+Host is up (0.11s latency).
+
+PORT      STATE SERVICE VERSION
+2222/tcp  open  ssh     Banana Studio SSH server app (net.xnano.android.sshserver.tv) (protocol 2.0)
+| ssh-hostkey: 
+|_  2048 71:90:e3:a7:c9:5d:83:66:34:88:3d:eb:b4:c7:88:fb (RSA)
+42135/tcp open  http    ES File Explorer Name Response httpd
+|_http-title: Site doesn't have a title (text/html).
+59777/tcp open  http    Bukkit JSONAPI httpd for Minecraft game server 3.6.0 or older
+|_http-title: Site doesn't have a title (text/plain).
+Service Info: OS: Android; Device: phone; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec 25 12:06:01 2026 -- 1 IP address (1 host up) scanned in 13.40 seconds
