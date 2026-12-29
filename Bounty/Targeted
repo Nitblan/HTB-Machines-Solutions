@@ -1,0 +1,14 @@
+# Nmap 7.993 scan initiated Mon Dec 28 21:36:46 2026 as: nmap -sCV -p80 -oN Targeted 10.129.101.45
+Nmap scan report for 10.129.101.45
+Host is up (0.073s latency).
+
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Microsoft IIS httpd 7.5
+|_http-title: Bounty
+| http-methods: 
+|_  Potentially risky methods: TRACE
+|_http-server-header: Microsoft-IIS/7.5
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec 28 21:36:59 2026 -- 1 IP address (1 host up) scanned in 13.35 seconds
